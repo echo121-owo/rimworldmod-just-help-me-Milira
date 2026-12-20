@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <JHMM.Title>派点米莉拉来！</JHMM.Title>
+  <JHMM.Multiplier>总援军点数倍率：{0}×</JHMM.Multiplier>
+  <JHMM.MaxMilira>米莉拉真人数量上限：{0}</JHMM.MaxMilira>
+  <JHMM.Explanation>先在预算内随机派遣青年战士和两种百战先锋，再用剩余点数派遣米粒安机械体。倍率作用于整队预算；数量是上限，不保证派满。真人上限为 0 时只派遣机械体。
+
+仅影响通过原版通讯台主动呼叫的米莉拉援军。随机事件援军、敌方袭击和其他派系不受影响。</JHMM.Explanation>
+  <JHMM.Reset>恢复默认设置</JHMM.Reset>
+</LanguageData>

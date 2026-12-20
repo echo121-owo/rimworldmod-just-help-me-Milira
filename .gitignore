@@ -1,0 +1,7 @@
+﻿**/bin/
+**/obj/
+References/*.dll
+References/*.pdb
+.build/
+.dist/
+Assemblies/*.pdb

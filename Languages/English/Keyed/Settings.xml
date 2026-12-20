@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <JHMM.Title>Just Help Me Milira!</JHMM.Title>
+  <JHMM.Multiplier>Total reinforcement budget multiplier: {0}x</JHMM.Multiplier>
+  <JHMM.MaxMilira>Maximum Milira people: {0}</JHMM.MaxMilira>
+  <JHMM.Explanation>Choose affordable Milira young warriors and both veteran types first, then spend the remaining budget on Milian mechs. The multiplier affects the entire force. The count is a maximum, subject to the budget. Set it to zero for mechs only.
+
+Only affects Milira reinforcements requested through the vanilla comms console. Random friendly raids, enemy raids and other factions are unchanged.</JHMM.Explanation>
+  <JHMM.Reset>Restore defaults</JHMM.Reset>
+</LanguageData>
